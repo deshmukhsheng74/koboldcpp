@@ -1,0 +1,3 @@
+# Koboldcpp
+
+Windows reference.
