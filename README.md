@@ -62,3 +62,4 @@ Save a preset on day one with the GPU layer count and context size you actually 
 Koboldcpp is developed as an open-source project; Kobold Lite is its bundled web interface. GGUF is a model file format associated with the llama.cpp ecosystem. Windows, Linux, and macOS are trademarks of their respective owners.
 
 <!-- m:54b7185531 -->
+
